@@ -1,0 +1,455 @@
+{
+  "note": "Bundled sample dataset. Used only when live services are unreachable. Scores shown with this data carry a disclosure banner.",
+  "properties": [
+    {
+      "address": "4553 Willow Way, Columbus, OH",
+      "propertyType": "residential",
+      "price": 615000,
+      "monthlyRent": 6410,
+      "squareFeet": 2043,
+      "yearBuilt": 1952,
+      "hoaMonthly": 0,
+      "propertyTaxAnnual": 10725,
+      "neighborhood": {
+        "county": "Franklin County",
+        "state": "OH",
+        "medianIncome": 62000,
+        "vacancyRate": 0.055,
+        "populationGrowthPct": 1.2,
+        "fmrRent": 1240
+      }
+    },
+    {
+      "address": "3650 Cherry Ln, Columbus, OH",
+      "propertyType": "residential",
+      "price": 505000,
+      "monthlyRent": 4370,
+      "squareFeet": 1967,
+      "yearBuilt": 1966,
+      "hoaMonthly": 0,
+      "propertyTaxAnnual": 8843,
+      "neighborhood": {
+        "county": "Franklin County",
+        "state": "OH",
+        "medianIncome": 62000,
+        "vacancyRate": 0.055,
+        "populationGrowthPct": 1.2,
+        "fmrRent": 1240
+      }
+    },
+    {
+      "address": "4017 Chestnut Ave, Columbus, OH",
+      "propertyType": "residential",
+      "price": 438000,
+      "monthlyRent": 3990,
+      "squareFeet": 1998,
+      "yearBuilt": 2019,
+      "hoaMonthly": 0,
+      "propertyTaxAnnual": 5027,
+      "neighborhood": {
+        "county": "Franklin County",
+        "state": "OH",
+        "medianIncome": 62000,
+        "vacancyRate": 0.055,
+        "populationGrowthPct": 1.2,
+        "fmrRent": 1240
+      }
+    },
+    {
+      "address": "5272 Maple Ave, Columbus, OH",
+      "propertyType": "commercial",
+      "price": 1198000,
+      "monthlyRent": 5950,
+      "squareFeet": 6042,
+      "yearBuilt": 1962,
+      "hoaMonthly": 0,
+      "propertyTaxAnnual": 22722,
+      "neighborhood": {
+        "county": "Franklin County",
+        "state": "OH",
+        "medianIncome": 62000,
+        "vacancyRate": 0.055,
+        "populationGrowthPct": 1.2,
+        "fmrRent": 1240
+      }
+    },
+    {
+      "address": "7247 Cedar Ln, Columbus, OH",
+      "propertyType": "commercial",
+      "price": 1168000,
+      "monthlyRent": 6450,
+      "squareFeet": 5221,
+      "yearBuilt": 2018,
+      "hoaMonthly": 0,
+      "propertyTaxAnnual": 18315,
+      "neighborhood": {
+        "county": "Franklin County",
+        "state": "OH",
+        "medianIncome": 62000,
+        "vacancyRate": 0.055,
+        "populationGrowthPct": 1.2,
+        "fmrRent": 1240
+      }
+    },
+    {
+      "address": "4222 Pine Rd, Phoenix, AZ",
+      "propertyType": "residential",
+      "price": 296000,
+      "monthlyRent": 1830,
+      "squareFeet": 1192,
+      "yearBuilt": 1952,
+      "hoaMonthly": 120,
+      "propertyTaxAnnual": 3010,
+      "neighborhood": {
+        "county": "Maricopa County",
+        "state": "AZ",
+        "medianIncome": 72000,
+        "vacancyRate": 0.042,
+        "populationGrowthPct": 2.1,
+        "fmrRent": 1490
+      }
+    },
+    {
+      "address": "2833 Cedar Ln, Phoenix, AZ",
+      "propertyType": "residential",
+      "price": 258000,
+      "monthlyRent": 2620,
+      "squareFeet": 812,
+      "yearBuilt": 2016,
+      "hoaMonthly": 0,
+      "propertyTaxAnnual": 2645,
+      "neighborhood": {
+        "county": "Maricopa County",
+        "state": "AZ",
+        "medianIncome": 72000,
+        "vacancyRate": 0.042,
+        "populationGrowthPct": 2.1,
+        "fmrRent": 1490
+      }
+    },
+    {
+      "address": "2873 Maple Ave, Phoenix, AZ",
+      "propertyType": "residential",
+      "price": 236000,
+      "monthlyRent": 960,
+      "squareFeet": 1355,
+      "yearBuilt": 1966,
+      "hoaMonthly": 120,
+      "propertyTaxAnnual": 5145,
+      "neighborhood": {
+        "county": "Maricopa County",
+        "state": "AZ",
+        "medianIncome": 72000,
+        "vacancyRate": 0.042,
+        "populationGrowthPct": 2.1,
+        "fmrRent": 1490
+      }
+    },
+    {
+      "address": "8351 Maple Ave, Phoenix, AZ",
+      "propertyType": "commercial",
+      "price": 368000,
+      "monthlyRent": 2100,
+      "squareFeet": 2526,
+      "yearBuilt": 1991,
+      "hoaMonthly": 0,
+      "propertyTaxAnnual": 4154,
+      "neighborhood": {
+        "county": "Maricopa County",
+        "state": "AZ",
+        "medianIncome": 72000,
+        "vacancyRate": 0.042,
+        "populationGrowthPct": 2.1,
+        "fmrRent": 1490
+      }
+    },
+    {
+      "address": "5467 Spruce Ave, Phoenix, AZ",
+      "propertyType": "commercial",
+      "price": 430000,
+      "monthlyRent": 3250,
+      "squareFeet": 2489,
+      "yearBuilt": 1962,
+      "hoaMonthly": 0,
+      "propertyTaxAnnual": 5221,
+      "neighborhood": {
+        "county": "Maricopa County",
+        "state": "AZ",
+        "medianIncome": 72000,
+        "vacancyRate": 0.042,
+        "populationGrowthPct": 2.1,
+        "fmrRent": 1490
+      }
+    },
+    {
+      "address": "1461 Birch Dr, Detroit, MI",
+      "propertyType": "residential",
+      "price": 151000,
+      "monthlyRent": 1510,
+      "squareFeet": 1103,
+      "yearBuilt": 1974,
+      "hoaMonthly": 210,
+      "propertyTaxAnnual": 2282,
+      "neighborhood": {
+        "county": "Wayne County",
+        "state": "MI",
+        "medianIncome": 43000,
+        "vacancyRate": 0.093,
+        "populationGrowthPct": -0.4,
+        "fmrRent": 1080
+      }
+    },
+    {
+      "address": "1790 Chestnut Ave, Detroit, MI",
+      "propertyType": "residential",
+      "price": 264000,
+      "monthlyRent": 2190,
+      "squareFeet": 1807,
+      "yearBuilt": 1988,
+      "hoaMonthly": 0,
+      "propertyTaxAnnual": 5576,
+      "neighborhood": {
+        "county": "Wayne County",
+        "state": "MI",
+        "medianIncome": 43000,
+        "vacancyRate": 0.093,
+        "populationGrowthPct": -0.4,
+        "fmrRent": 1080
+      }
+    },
+    {
+      "address": "1395 Poplar Rd, Detroit, MI",
+      "propertyType": "residential",
+      "price": 176000,
+      "monthlyRent": 1010,
+      "squareFeet": 782,
+      "yearBuilt": 2022,
+      "hoaMonthly": 0,
+      "propertyTaxAnnual": 3700,
+      "neighborhood": {
+        "county": "Wayne County",
+        "state": "MI",
+        "medianIncome": 43000,
+        "vacancyRate": 0.093,
+        "populationGrowthPct": -0.4,
+        "fmrRent": 1080
+      }
+    },
+    {
+      "address": "7689 Birch Dr, Detroit, MI",
+      "propertyType": "commercial",
+      "price": 422000,
+      "monthlyRent": 3600,
+      "squareFeet": 2281,
+      "yearBuilt": 1962,
+      "hoaMonthly": 0,
+      "propertyTaxAnnual": 7000,
+      "neighborhood": {
+        "county": "Wayne County",
+        "state": "MI",
+        "medianIncome": 43000,
+        "vacancyRate": 0.093,
+        "populationGrowthPct": -0.4,
+        "fmrRent": 1080
+      }
+    },
+    {
+      "address": "4244 Cedar Ln, Detroit, MI",
+      "propertyType": "commercial",
+      "price": 1150000,
+      "monthlyRent": 5650,
+      "squareFeet": 6921,
+      "yearBuilt": 2011,
+      "hoaMonthly": 0,
+      "propertyTaxAnnual": 13332,
+      "neighborhood": {
+        "county": "Wayne County",
+        "state": "MI",
+        "medianIncome": 43000,
+        "vacancyRate": 0.093,
+        "populationGrowthPct": -0.4,
+        "fmrRent": 1080
+      }
+    },
+    {
+      "address": "3906 Elm Ct, Austin, TX",
+      "propertyType": "residential",
+      "price": 208000,
+      "monthlyRent": 1370,
+      "squareFeet": 1694,
+      "yearBuilt": 2019,
+      "hoaMonthly": 210,
+      "propertyTaxAnnual": 3417,
+      "neighborhood": {
+        "county": "Travis County",
+        "state": "TX",
+        "medianIncome": 86000,
+        "vacancyRate": 0.038,
+        "populationGrowthPct": 2.6,
+        "fmrRent": 1720
+      }
+    },
+    {
+      "address": "657 Oak St, Austin, TX",
+      "propertyType": "residential",
+      "price": 260000,
+      "monthlyRent": 2590,
+      "squareFeet": 1984,
+      "yearBuilt": 1988,
+      "hoaMonthly": 0,
+      "propertyTaxAnnual": 4672,
+      "neighborhood": {
+        "county": "Travis County",
+        "state": "TX",
+        "medianIncome": 86000,
+        "vacancyRate": 0.038,
+        "populationGrowthPct": 2.6,
+        "fmrRent": 1720
+      }
+    },
+    {
+      "address": "704 Spruce Ave, Austin, TX",
+      "propertyType": "residential",
+      "price": 525000,
+      "monthlyRent": 1930,
+      "squareFeet": 1880,
+      "yearBuilt": 1981,
+      "hoaMonthly": 0,
+      "propertyTaxAnnual": 7837,
+      "neighborhood": {
+        "county": "Travis County",
+        "state": "TX",
+        "medianIncome": 86000,
+        "vacancyRate": 0.038,
+        "populationGrowthPct": 2.6,
+        "fmrRent": 1720
+      }
+    },
+    {
+      "address": "460 Aspen Dr, Austin, TX",
+      "propertyType": "commercial",
+      "price": 560000,
+      "monthlyRent": 3300,
+      "squareFeet": 2436,
+      "yearBuilt": 1984,
+      "hoaMonthly": 0,
+      "propertyTaxAnnual": 6440,
+      "neighborhood": {
+        "county": "Travis County",
+        "state": "TX",
+        "medianIncome": 86000,
+        "vacancyRate": 0.038,
+        "populationGrowthPct": 2.6,
+        "fmrRent": 1720
+      }
+    },
+    {
+      "address": "5559 Chestnut Ave, Austin, TX",
+      "propertyType": "commercial",
+      "price": 548000,
+      "monthlyRent": 4200,
+      "squareFeet": 2199,
+      "yearBuilt": 1984,
+      "hoaMonthly": 0,
+      "propertyTaxAnnual": 7047,
+      "neighborhood": {
+        "county": "Travis County",
+        "state": "TX",
+        "medianIncome": 86000,
+        "vacancyRate": 0.038,
+        "populationGrowthPct": 2.6,
+        "fmrRent": 1720
+      }
+    },
+    {
+      "address": "1197 Birch Dr, Patchogue, NY",
+      "propertyType": "residential",
+      "price": 364000,
+      "monthlyRent": 1890,
+      "squareFeet": 1027,
+      "yearBuilt": 2022,
+      "hoaMonthly": 210,
+      "propertyTaxAnnual": 3067,
+      "neighborhood": {
+        "county": "Suffolk County",
+        "state": "NY",
+        "medianIncome": 104000,
+        "vacancyRate": 0.061,
+        "populationGrowthPct": 0.3,
+        "fmrRent": 2150
+      }
+    },
+    {
+      "address": "4050 Willow Way, Patchogue, NY",
+      "propertyType": "residential",
+      "price": 604000,
+      "monthlyRent": 3820,
+      "squareFeet": 1999,
+      "yearBuilt": 2007,
+      "hoaMonthly": 0,
+      "propertyTaxAnnual": 5116,
+      "neighborhood": {
+        "county": "Suffolk County",
+        "state": "NY",
+        "medianIncome": 104000,
+        "vacancyRate": 0.061,
+        "populationGrowthPct": 0.3,
+        "fmrRent": 2150
+      }
+    },
+    {
+      "address": "934 Juniper St, Patchogue, NY",
+      "propertyType": "residential",
+      "price": 544000,
+      "monthlyRent": 4670,
+      "squareFeet": 1319,
+      "yearBuilt": 1952,
+      "hoaMonthly": 120,
+      "propertyTaxAnnual": 7030,
+      "neighborhood": {
+        "county": "Suffolk County",
+        "state": "NY",
+        "medianIncome": 104000,
+        "vacancyRate": 0.061,
+        "populationGrowthPct": 0.3,
+        "fmrRent": 2150
+      }
+    },
+    {
+      "address": "7660 Pine Rd, Patchogue, NY",
+      "propertyType": "commercial",
+      "price": 1181000,
+      "monthlyRent": 7750,
+      "squareFeet": 5060,
+      "yearBuilt": 1962,
+      "hoaMonthly": 0,
+      "propertyTaxAnnual": 21194,
+      "neighborhood": {
+        "county": "Suffolk County",
+        "state": "NY",
+        "medianIncome": 104000,
+        "vacancyRate": 0.061,
+        "populationGrowthPct": 0.3,
+        "fmrRent": 2150
+      }
+    },
+    {
+      "address": "5563 Poplar Rd, Patchogue, NY",
+      "propertyType": "commercial",
+      "price": 566000,
+      "monthlyRent": 3300,
+      "squareFeet": 2182,
+      "yearBuilt": 2003,
+      "hoaMonthly": 0,
+      "propertyTaxAnnual": 7827,
+      "neighborhood": {
+        "county": "Suffolk County",
+        "state": "NY",
+        "medianIncome": 104000,
+        "vacancyRate": 0.061,
+        "populationGrowthPct": 0.3,
+        "fmrRent": 2150
+      }
+    }
+  ]
+}
