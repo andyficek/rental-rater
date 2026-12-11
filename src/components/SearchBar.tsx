@@ -21,24 +21,39 @@ export default function SearchBar({ onSearch, loading }: Props) {
   }, [address]);
 
   // Live suggestions from Nominatim via the serverless proxy. Debounced so we
-  // stay well under Nominatim's 1 request/second limit.
+  // stay well under Nominatim's 1 request/second limit, with stale requests
+  // aborted and per-query results cached so re-typing never refetches.
+  const suggestCache = useRef(new Map<string, string[]>());
   useEffect(() => {
     const q = address.trim();
     if (q.length < 3) {
       setLive([]);
       return;
     }
+    const cached = suggestCache.current.get(q.toLowerCase());
+    if (cached) {
+      setLive(cached);
+      return;
+    }
+    const controller = new AbortController();
     const t = setTimeout(async () => {
       try {
-        const r = await fetch(`/api/suggest?q=${encodeURIComponent(q)}`);
+        const r = await fetch(`/api/suggest?q=${encodeURIComponent(q)}`, {
+          signal: controller.signal,
+        });
         if (!r.ok) return;
         const data = (await r.json()) as { suggestions?: string[] };
-        setLive(Array.isArray(data.suggestions) ? data.suggestions : []);
+        const list = Array.isArray(data.suggestions) ? data.suggestions : [];
+        suggestCache.current.set(q.toLowerCase(), list);
+        setLive(list);
       } catch {
-        // Offline or proxy down. Preset matches still work.
+        // Offline, aborted, or proxy down. Preset matches still work.
       }
     }, 350);
-    return () => clearTimeout(t);
+    return () => {
+      clearTimeout(t);
+      controller.abort();
+    };
   }, [address]);
 
   // Presets first, then live suggestions, deduped case-insensitively.
