@@ -1,10 +1,20 @@
-import type { VercelRequest, VercelResponse } from "@vercel/node";
 import { countyCore } from "./countyCore";
 
 /**
  * Vercel serverless wrapper: /api/county?fips=17113 -> county rental stats.
+ *
+ * NOTE: intentionally no `@vercel/node` import — structural types only, so
+ * the lambda has zero external module dependencies at load time.
  */
-export default async function handler(req: VercelRequest, res: VercelResponse) {
+interface Req {
+  query: Record<string, string | string[] | undefined>;
+}
+interface Res {
+  setHeader(name: string, value: string): void;
+  status(code: number): { json(body: unknown): void };
+}
+
+export default async function handler(req: Req, res: Res) {
   const fips = String(req.query.fips ?? "").trim();
   if (!fips) {
     return res.status(400).json({ error: "fips query param required" });
