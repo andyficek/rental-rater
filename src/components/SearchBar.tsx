@@ -20,9 +20,10 @@ export default function SearchBar({ onSearch, loading }: Props) {
     return presetAddresses().filter((a) => a.toLowerCase().includes(q));
   }, [address]);
 
-  // Live suggestions from Nominatim via the serverless proxy. Debounced so we
-  // stay well under Nominatim's 1 request/second limit, with stale requests
-  // aborted and per-query results cached so re-typing never refetches.
+  // Live suggestions from Nominatim via the serverless proxy. Only fetch
+  // after the user stops typing for 3s (well under Nominatim's 1 req/s
+  // limit), with stale requests aborted and per-query results cached so
+  // re-typing never refetches.
   const suggestCache = useRef(new Map<string, string[]>());
   useEffect(() => {
     const q = address.trim();
@@ -49,7 +50,7 @@ export default function SearchBar({ onSearch, loading }: Props) {
       } catch {
         // Offline, aborted, or proxy down. Preset matches still work.
       }
-    }, 350);
+    }, 3000);
     return () => {
       clearTimeout(t);
       controller.abort();
