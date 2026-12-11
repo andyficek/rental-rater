@@ -1,4 +1,4 @@
-import { lookupCore } from "./lookupCore";
+import { lookupCore } from "./lookupCore.js";
 
 /**
  * Vercel serverless wrapper around the shared lookup core. Keys come from

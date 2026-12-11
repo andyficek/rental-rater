@@ -1,4 +1,4 @@
-import { countyCore } from "./countyCore";
+import { countyCore } from "./countyCore.js";
 
 /**
  * Vercel serverless wrapper: /api/county?fips=17113 -> county rental stats.

@@ -1,4 +1,4 @@
-import { suggestCore } from "./suggestCore";
+import { suggestCore } from "./suggestCore.js";
 
 /**
  * Vercel serverless wrapper around the shared Nominatim autocomplete core.
