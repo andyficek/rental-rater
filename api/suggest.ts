@@ -1,5 +1,5 @@
 import type { VercelRequest, VercelResponse } from "@vercel/node";
-import { suggestCore } from "./suggestCore.ts";
+import { suggestCore } from "./suggestCore";
 
 /**
  * Vercel serverless wrapper around the shared Nominatim autocomplete core.

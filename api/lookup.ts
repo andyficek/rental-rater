@@ -1,5 +1,5 @@
 import type { VercelRequest, VercelResponse } from "@vercel/node";
-import { lookupCore } from "./lookupCore.ts";
+import { lookupCore } from "./lookupCore";
 
 /**
  * Vercel serverless wrapper around the shared lookup core. Keys come from
@@ -10,6 +10,10 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   if (!address) {
     return res.status(400).json({ error: "address query param required" });
   }
-  const { status, body } = await lookupCore(address, process.env);
-  return res.status(status).json(body);
+  try {
+    const { status, body } = await lookupCore(address, process.env);
+    return res.status(status).json(body);
+  } catch (err: any) {
+    return res.status(502).json({ error: `lookup failed: ${err?.message}` });
+  }
 }
